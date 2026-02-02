@@ -1,4 +1,6 @@
-﻿# Bill Tech Wiki
+﻿![BillTech Logo](_images/billtech-logo.png)
+
+# Bill Tech Wiki
 
 Welcome to the Bill Tech wiki. This wiki documents system-level design, machines, and progression rules.
 
