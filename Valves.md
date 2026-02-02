@@ -1,4 +1,4 @@
-# Valves
+﻿# Valves
 
 **Valves** control fluid flow in Bill Tech pipe networks.
 
@@ -103,9 +103,9 @@ Valves do not store fluids and do not modify fluid properties.
 
 Valves fail predictably:
 
-- No power → default state
-- Broken valve → no flow
-- Invalid signal → no change
+- No power -> default state
+- Broken valve -> no flow
+- Invalid signal -> no change
 
 Valves never destroy fluids unless explicitly configured to do so.
 

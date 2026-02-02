@@ -1,4 +1,4 @@
-# Cable Run Block
+﻿# Cable Run Block
 
 The **Cable Run Block** is a mid-tier infrastructure block designed to organize and compress multiple pipes and cables into a single block space. It exists to solve cable clutter without changing system behavior or introducing magical routing.
 
@@ -32,7 +32,7 @@ The Cable Run Block does **not** modify flow rules. All existing pipe and cable 
 ## Channel Behavior
 
 - Each channel acts as its own straight-through run
-- Channels follow the block’s orientation
+- Channels follow the block's orientation
 - Runs can:
   - Continue straight
   - Turn at corners

@@ -1,4 +1,4 @@
-# Concrete Mixer
+﻿# Concrete Mixer
 
 The **Concrete Mixer** automates vanilla concrete production.
 
@@ -36,13 +36,13 @@ The machine always produces a useful output and never wastes inputs.
 
 ### With Water Supplied
 - Output: **Concrete Blocks**
-- Dye present → colored concrete
-- No dye → white concrete
+- Dye present -> colored concrete
+- No dye -> white concrete
 
 ### Without Water Supplied
 - Output: **Concrete Powder**
-- Dye present → colored concrete powder
-- No dye → white concrete powder
+- Dye present -> colored concrete powder
+- No dye -> white concrete powder
 
 Water acts as an upgrade, not a requirement.
 
@@ -63,7 +63,7 @@ This allows early-game use without fluid infrastructure and seamless upgrading l
 The Concrete Mixer requires energy to operate.
 
 - Energy consumption scales with throughput
-- No energy → no processing
+- No energy -> no processing
 
 ---
 

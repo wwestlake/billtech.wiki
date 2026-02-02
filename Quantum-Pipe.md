@@ -1,4 +1,4 @@
-# Quantum Pipe
+﻿# Quantum Pipe
 
 The **Quantum Pipe** is the pinnacle of Bill Tech conduit engineering.
 
@@ -45,7 +45,7 @@ All fluid rules still apply:
 - Throughput is finite
 - Dangerous fluids remain dangerous
 
-The Quantum Pipe does not make fluids safer—it makes them easier to route.
+The Quantum Pipe does not make fluids safer--it makes them easier to route.
 
 ---
 

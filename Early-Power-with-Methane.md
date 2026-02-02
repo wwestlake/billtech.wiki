@@ -1,4 +1,4 @@
-# Early Power with Methane
+﻿# Early Power with Methane
 
 This guide explains how to produce **early-game energy** using **methane**, a renewable gas harvested from swamp biomes.  
 The methane system is designed to provide reliable starter power without requiring complex chemistry or advanced machinery.
@@ -111,7 +111,7 @@ To produce more power:
 - Add more Methane Tanks for buffering
 - Run multiple generators in parallel
 
-There are no artificial limits — scaling is controlled by:
+There are no artificial limits -- scaling is controlled by:
 - Crafting cost
 - Space
 - Infrastructure effort
@@ -125,7 +125,7 @@ There are no artificial limits — scaling is controlled by:
 - It teaches gas handling without complex simulation
 - The system is simple, visible, and predictable
 
-Methane is not the most powerful fuel — but it is dependable.
+Methane is not the most powerful fuel -- but it is dependable.
 
 ---
 
@@ -140,6 +140,6 @@ If you can:
 
 You are ready to move on to more advanced fuels and chemistry.
 
-Early power isn’t about speed.
+Early power isn't about speed.
 
-It’s about control.
+It's about control.

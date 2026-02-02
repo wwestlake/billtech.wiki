@@ -1,4 +1,4 @@
-# Basic Pipe Extruder
+﻿# Basic Pipe Extruder
 
 The **Basic Pipe Extruder** is the first dedicated manufacturing machine in **Bill Tech**.  
 It exists for one simple reason:
@@ -38,9 +38,9 @@ Those capabilities are reserved for higher-tier extruders.
 
 The Basic Pipe Extruder UI is intentionally minimal:
 
-- **Input Slot(s)** – Raw materials required for pipe fabrication  
-- **Output Slot** – Finished pipe  
-- **Progress Indicator** – Shows active extrusion  
+- **Input Slot(s)** - Raw materials required for pipe fabrication  
+- **Output Slot** - Finished pipe  
+- **Progress Indicator** - Shows active extrusion  
 
 There are no modes, tabs, or configuration screens.  
 If the correct materials are present, the machine works.
@@ -76,7 +76,7 @@ This allows Bill Tech to integrate naturally into existing tech mod ecosystems w
 - Manual pipe production is expected at this stage
 - Throughput is intentionally limited to encourage later upgrades
 
-If you find yourself crafting large quantities of pipe by hand, that is a signal—not a failure.
+If you find yourself crafting large quantities of pipe by hand, that is a signal--not a failure.
 
 ---
 
@@ -84,9 +84,9 @@ If you find yourself crafting large quantities of pipe by hand, that is a signal
 
 The Basic Pipe Extruder is the foundation of a larger extrusion system:
 
-- **Advanced Pipe Extruder** – Improved speed and material options
-- **Industrial Pipe Extruder** – High throughput, automation-ready
-- **Quantum Pipe Extruder** – Endgame manufacturing and abstraction
+- **Advanced Pipe Extruder** - Improved speed and material options
+- **Industrial Pipe Extruder** - High throughput, automation-ready
+- **Quantum Pipe Extruder** - Endgame manufacturing and abstraction
 
 You are not meant to use this machine forever.
 
@@ -109,3 +109,4 @@ Once this rule is learned, Bill Tech assumes you are ready for more responsibili
 - Fluid Conduits
 - Copper Pipe
 - Machine Frames
+

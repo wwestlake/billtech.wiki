@@ -1,8 +1,8 @@
-# Copper Pipe (Water Pipe)
+﻿# Copper Pipe (Water Pipe)
 
 The **Copper Pipe** is the foundational fluid conduit in **Bill Tech**.
 
-It is designed specifically for transporting **water and non-volatile fluids** through industrial systems. Simple, reliable, and intentionally limited, the Copper Pipe introduces players to Bill Tech’s network-based infrastructure without unnecessary complexity.
+It is designed specifically for transporting **water and non-volatile fluids** through industrial systems. Simple, reliable, and intentionally limited, the Copper Pipe introduces players to Bill Tech's network-based infrastructure without unnecessary complexity.
 
 This is where fluid systems begin.
 
@@ -97,7 +97,7 @@ Copper Pipes are intended for:
 - Water-dependent machines
 - Foundational factory layouts
 
-They are not obsolete later—but they are no longer sufficient for all tasks.
+They are not obsolete later--but they are no longer sufficient for all tasks.
 
 As industrial systems grow, additional conduit types become necessary.
 
