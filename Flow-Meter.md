@@ -1,23 +1,24 @@
-﻿# Flow Meter
+# Flow Meter
 
-The Flow Meter is a thin, black pipe segment that measures live fluid flow.
+The **Flow Meter** measures fluid movement through pipes and displays the current transfer rate.
 
-## Placement
-- Place it in-line with pipes (it connects like a normal pipe).
-- It behaves as a pipe node and can sit between any pipe segments.
+## Overview
+- Inline pipe component.
+- Displays flow rate for debugging and tuning.
 
-## Display Controls
-- **Right-click**: rotate which face shows the display
-- **Shift + Right-click**: flip arrow direction
+## Inputs and Outputs
+- **Fluid input/output:** inline with the pipe network.
 
-## What It Shows
-- **Arrow** indicates flow direction (user-configurable)
-- **Text** shows live rate in **mB/t**
+## UI
+- No inventory UI.
+- Displays flow rate on the block face.
 
-## Redstone Output
-- Emits a comparator signal based on flow rate:
-  - 0–15 scale per tick (max 15)
+## Side Configuration
+- Not applicable (inline component).
+
+## Recipe
+**TBD** (recipe not yet defined in data files).
 
 ## Notes
-- Display face does not affect actual flow.
-- The arrow is for readability only.
+- Useful for diagnosing bottlenecks.
+- See also: Pump, Regulator, Valve.

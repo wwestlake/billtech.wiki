@@ -5,12 +5,18 @@
 
 ## Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
+- [Architecture Rules](Architecture-Rules)
+- [UI Side Configuration](UI-Side-Configuration)
 
 ## Infrastructure
 - [Copper Water Pipe](Copper-Water-Pipe)
 - [Flow Meter](Flow-Meter)
-- [Valves](Valves)
+- [Valve](Valve)
+- [Check Valve](Check-Valve)
+- [Regulator](Regulator)
 - [Industrial Tank](Industrial-Tank)
+- [Tank Controller](Tank-Controller)
+- [Pump](Pump)
 - [Cable Run Block](Cable-Run-Block)
 - [Quantum Pipe](Quantum-Pipe)
 
@@ -18,6 +24,12 @@
 - [Basic Combustion Generator](Basic-Combustion-Generator)
 - [Basic Pipe Extruder](Basic-Pipe-Extruder)
 - [Concrete Mixer](Concrete-Mixer)
+- [Electric Furnace](Electric-Furnace)
+- [Coal Pyrolyzer](Coal-Pyrolyzer)
+- [Oil Extractor](Oil-Extractor)
+- [Distiller](Distiller)
+- [Paper Press](Paper-Press)
 
 ## Guides
 - [Early Power with Methane](Early-Power-with-Methane)
+- [Recipe Book (Tier 1)](Recipe-Book)

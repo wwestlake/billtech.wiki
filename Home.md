@@ -25,6 +25,7 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Basic Combustion Generator](Basic-Combustion-Generator)
 - [Basic Pipe Extruder](Basic-Pipe-Extruder)
 - [Concrete Mixer](Concrete-Mixer)
+- [Electric Furnace](Electric-Furnace)
 
 ### Guides
 - [Early Power with Methane](Early-Power-with-Methane)
