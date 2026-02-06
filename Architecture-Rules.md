@@ -15,6 +15,7 @@ This page captures stable decisions that affect architecture and gameplay. These
 - All machines open a UI on right-click.
 - No direct "click-to-insert" item behavior on blocks.
 - Items are placed via UI slots only.
+- If a block is added, it must ship with a recipe at the same time.
 
 ## Side Configuration
 - Side I/O is configurable for any transport a machine supports.
