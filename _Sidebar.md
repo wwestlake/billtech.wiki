@@ -17,6 +17,7 @@
 - [Industrial Tank](Industrial-Tank)
 - [Tank Controller](Tank-Controller)
 - [Pump](Pump)
+- [Pipe Covers](Pipe-Covers)
 - [Cable Run Block](Cable-Run-Block)
 - [Quantum Pipe](Quantum-Pipe)
 

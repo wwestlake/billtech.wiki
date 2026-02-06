@@ -49,11 +49,57 @@ These come from a Grinder/Separator that processes vanilla stone and sediment bl
 - Sodium Salt
 - Sulfur Powder
 
+### Default Mapping (v1)
+- Sand, Red Sand, Sandstone -> Silica Powder.
+- Calcite, Dripstone Block -> Lime Powder.
+- Clay, Terracotta -> Alumina Powder.
+- Stone, Deepslate, Tuff -> Iron Oxide Powder.
+- Sandstone, Red Sand -> Sodium Salt.
+- Basalt, Blackstone, Netherrack -> Sulfur Powder.
+- Any run (low chance) -> Slag.
+
 ### Acids and Bases
 - Sulfuric Acid (from sulfur + water + energy)
 - Hydrochloric Acid (from sodium salt + water + energy)
 - Sodium Hydroxide (from sodium salt + water + energy)
 - Quicklime / Limewater (from lime powder + water + energy)
+
+### Nether-Derived (Fictional)
+- Nether Brine (fluid): netherrack + water + energy; yields salts + trace powders.
+- Obsidian Flux (fluid): basalt + lava + energy.
+- Ember Resin (fluid): nether wart blocks + heat.
+- Netherite Catalyst (powder): netherite scrap + sulfur powder (small yields).
+
+### Byproducts
+- Slag (powder): low-value mineral separation byproduct; can be reprocessed.
+- Sludge (fluid): waste fluid that must be stored or handled.
+
+## Organic Chemistry (Tier 2 Starter)
+Crude oil is refined into fractions, then converted into plastics, rubber, and lubricants using heat and inorganic reagents.
+
+### Primary Refinery Fractions
+- Light Fuel (fluid): Tier 2 generator fuel.
+- Heavy Fuel (fluid): heavy generator fuel or cracking feedstock.
+- Naphtha (fluid): plastic precursor.
+- Lubricant Base (fluid): raw lubricant feedstock.
+- Bitumen (fluid): heavy residue for seals/asphalt.
+
+### Secondary Processing
+- Cracking: Heavy Fuel + energy -> Light Fuel + Naphtha.
+- Polymerization: Naphtha + Catalyst -> Plastic Resin.
+- Vulcanization: Plastic Resin + Sulfur -> Rubber.
+- Refining: Lubricant Base + filtration -> Lubricant.
+
+### Organic Materials
+- Plastic Resin (item or fluid).
+- Plastic Sheet (item).
+- Rubber (item).
+- Lubricant (fluid).
+- Bitumen (fluid).
+
+### Catalysts / Additives
+- Sulfur (from inorganic chain).
+- Acid wash (HCl or H2SO4) to boost yield or purity (optional).
 
 ## Rules and Constraints
 - No new worldgen ores or blocks for this tier.
