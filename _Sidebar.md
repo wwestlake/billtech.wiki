@@ -29,7 +29,9 @@
 - [Coal Pyrolyzer](Coal-Pyrolyzer)
 - [Oil Extractor](Oil-Extractor)
 - [Distiller](Distiller)
+- [Cracking Tower](Cracking-Tower)
 - [Paper Press](Paper-Press)
+- [Reactor](Reactor)
 
 ## Guides
 - [Early Power with Methane](Early-Power-with-Methane)
