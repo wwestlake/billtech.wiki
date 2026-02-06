@@ -18,6 +18,49 @@ This page defines the Tier 2 industrial chemistry path. The goal is to turn basi
 - Refinery: crude oil in, light fuel + heavy fuel out, sludge byproduct.
 - Distiller: splits crude or intermediate fluids into cleaner fractions.
 - Cracker (future): converts heavy fuel into light fuel (energy intensive).
+- Reactor: water + mineral powders + power -> industrial acids and bases.
+
+## Tier 2 Refining Model (Three Stages)
+This uses a simplified industrial flow: **Separation -> Transformation -> Synthesis**.
+
+### Stage 1: Separation (Refinery)
+Crude Oil -> Fractions (not final products)
+- Light Fraction
+- Medium Fraction
+- Heavy Fraction
+- Residue
+
+### Stage 2: Transformation (Chemistry)
+Fractions become capabilities, not products.
+
+Light Fraction
+- Light Fraction + Heat -> Fuel Gas
+- Light Fraction + Acid -> Reactive Solvent
+
+Medium Fraction
+- Medium Fraction + Base -> Organic Solvent
+- Medium Fraction + Heat -> Polymer Precursor
+
+Heavy Fraction
+- Heavy Fraction + Heat -> Lubricant Base
+- Heavy Fraction + Acid -> Reactive Residue
+
+Residue
+- Residue + Acid -> Tar Slurry
+- Residue + Heat -> Carbon Pitch (future use)
+
+### Stage 3: Synthesis (Materials)
+Now things become buildable.
+- Organic Solvent + Polymer Precursor -> Plastic Resin
+- Lubricant Base -> Machine Lubricant
+- Polymer Precursor + Sulfur -> Rubber Compound
+- Plastic Resin + Fiber -> Insulation / Casings
+
+### Design Rules
+- **Fractions are more important than products.**
+- **Acids/bases control path, not quantity.**
+- **Byproducts are unavoidable but reusable later.**
+- **Names carry intent more than chemistry.**
 
 ## Primary Fluids
 - Crude Oil: base feedstock for the refinery path.
@@ -47,22 +90,27 @@ These come from a Grinder/Separator that processes vanilla stone and sediment bl
 - Alumina Powder
 - Iron Oxide Powder
 - Sodium Salt
+- Soda Ash
 - Sulfur Powder
+- Phosphorus Powder
 
 ### Default Mapping (v1)
-- Sand, Red Sand, Sandstone -> Silica Powder.
+- Sand -> Silica Powder + Soda Ash.
+- Red Sand, Sandstone -> Silica Powder + Sodium Salt.
 - Calcite, Dripstone Block -> Lime Powder.
 - Clay, Terracotta -> Alumina Powder.
 - Stone, Deepslate, Tuff -> Iron Oxide Powder.
-- Sandstone, Red Sand -> Sodium Salt.
 - Basalt, Blackstone, Netherrack -> Sulfur Powder.
+- Glow Ink Sac -> Phosphorus Powder.
 - Any run (low chance) -> Slag.
 
 ### Acids and Bases
 - Sulfuric Acid (from sulfur + water + energy)
 - Hydrochloric Acid (from sodium salt + water + energy)
-- Sodium Hydroxide (from sodium salt + water + energy)
-- Quicklime / Limewater (from lime powder + water + energy)
+- Phosphoric Acid (from phosphorus + water + energy)
+- Sodium Hydroxide (from soda ash + water + energy)
+- Quicklime (smelt lime powder)
+- Limewater (from lime powder + water + energy)
 
 ### Nether-Derived (Fictional)
 - Nether Brine (fluid): netherrack + water + energy; yields salts + trace powders.
