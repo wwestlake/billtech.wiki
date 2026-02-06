@@ -31,6 +31,30 @@ This page defines the Tier 2 industrial chemistry path. The goal is to turn basi
 - Salts/acids from refinery or distillation waste streams.
 - Silicates and mineral traces from lava or deepslate processing.
 
+## Inorganic Chemistry (Default List)
+These come from a Grinder/Separator that processes vanilla stone and sediment blocks into mineral powders. The powders then feed acid/base production.
+
+### Vanilla Sources
+- Stone, Cobblestone, Andesite, Diorite, Granite
+- Deepslate, Cobbled Deepslate, Tuff
+- Basalt, Calcite
+- Sand, Red Sand
+- Clay, Mud (optional)
+
+### Mineral Powders
+- Silica Powder
+- Lime Powder
+- Alumina Powder
+- Iron Oxide Powder
+- Sodium Salt
+- Sulfur Powder
+
+### Acids and Bases
+- Sulfuric Acid (from sulfur + water + energy)
+- Hydrochloric Acid (from sodium salt + water + energy)
+- Sodium Hydroxide (from sodium salt + water + energy)
+- Quicklime / Limewater (from lime powder + water + energy)
+
 ## Rules and Constraints
 - No new worldgen ores or blocks for this tier.
 - Everything is craftable or machine-processed from vanilla sources.
