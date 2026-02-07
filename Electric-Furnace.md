@@ -22,7 +22,13 @@ The **Electric Furnace** is a Tier 1 powered smelter. It processes any vanilla s
 - Configurable per side (see UI Side Configuration).
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Steel Ingot | Steel Ingot |
+| Steel Ingot | Furnace | Steel Ingot |
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
 
 ## Process
 ```

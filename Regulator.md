@@ -17,7 +17,13 @@ The **Regulator** opens or closes a fluid path based on tank fill level.
 - Supports **fluids**.
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | (empty) | Steel Ingot |
+| Redstone | Tank Block | Redstone |
+| Steel Ingot | (empty) | Steel Ingot |
 
 ## Notes
 - Designed for automated tank control.

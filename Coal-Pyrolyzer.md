@@ -26,7 +26,13 @@ Coal/Charcoal + Power -> 1000 mB Crude Oil
 ```
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Steel Ingot | Steel Ingot |
+| Steel Ingot | Grindstone | Steel Ingot |
+| Steel Ingot | Electric Furnace | Steel Ingot |
 
 ## Notes
 - The output is crude oil (direct), not coal oil.

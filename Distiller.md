@@ -26,7 +26,13 @@ The **Distiller** refines crude oil into fuel fractions and sludge.
 ```
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Glass | Steel Ingot |
+| Glass | Tank Block | Glass |
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
 
 ## Notes
 - Sludge is hazardous; see Sludge handling rules.

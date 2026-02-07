@@ -26,4 +26,10 @@ Paper + Power -> Plastic Sheet
 ```
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Steel Ingot | Steel Ingot |
+| Steel Ingot | Piston | Steel Ingot |
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
