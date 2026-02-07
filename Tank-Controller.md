@@ -16,7 +16,13 @@ The **Tank Controller** provides a UI for viewing total tank contents and fill p
 - Not applicable.
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Redstone | Steel Ingot |
+| Glass | Tank Block | Glass |
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
 
 ## Notes
 - Place adjacent to tank blocks to monitor the network.
