@@ -17,7 +17,13 @@ The **Flow Meter** measures fluid movement through pipes and displays the curren
 - Not applicable (inline component).
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | (empty) | Steel Ingot |
+| Redstone | Glass | Redstone |
+| Steel Ingot | (empty) | Steel Ingot |
 
 ## Notes
 - Useful for diagnosing bottlenecks.

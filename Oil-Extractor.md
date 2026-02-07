@@ -30,7 +30,13 @@ Deepslate + Power -> Crude Oil
 ```
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Steel Ingot | Steel Ingot |
+| Steel Ingot | Deepslate | Steel Ingot |
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
 
 ## Notes
 - Bricks/Tiles produce half yield (2 blocks = 1 bucket).

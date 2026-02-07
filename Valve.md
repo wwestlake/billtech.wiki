@@ -17,7 +17,13 @@ The **Valve** is a manual on/off gate for fluid pipes.
 - Supports **fluids**.
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | (empty) | Steel Ingot |
+| Iron Ingot | Redstone | Iron Ingot |
+| Steel Ingot | (empty) | Steel Ingot |
 
 ## Notes
 - Open/closed state controls flow.

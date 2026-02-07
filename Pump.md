@@ -18,7 +18,13 @@ The **Pump** moves fluids through a pipe network using power.
 - Supports **fluids** and **power**.
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | Insulated Copper Cable | Steel Ingot |
+| Piston | (empty) | Piston |
+| Steel Ingot | Redstone | Steel Ingot |
 
 ## Notes
 - Intended for controlled, directional flow.

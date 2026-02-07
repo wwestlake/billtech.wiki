@@ -17,7 +17,13 @@ The **Check Valve** is a one-way fluid gate.
 - Supports **fluids**.
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Steel Ingot | (empty) | Steel Ingot |
+| Iron Ingot | Redstone | Iron Ingot |
+| Steel Ingot | Redstone | Steel Ingot |
 
 ## Notes
 - Orientation determines allowed flow direction.

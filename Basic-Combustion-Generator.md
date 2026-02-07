@@ -21,7 +21,13 @@ The **Basic Combustion Generator** is the Tier 1 power source. It burns solid fu
 - Configurable per side (see UI Side Configuration).
 
 ## Recipe
-**TBD** (recipe not yet defined in data files).
+Crafting recipe:
+
+|   |   |   |
+|---|---|---|
+| Iron Ingot | Cloth Insulated Copper Cable | Iron Ingot |
+| Furnace | Tank Block | Furnace |
+| Iron Ingot | Redstone | Iron Ingot |
 
 ## Notes
 - Use with the electric furnace, pyrolyzer, and other Tier 1 machines.
