@@ -6,8 +6,10 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 
 ## Quick Links
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
+- [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
 - [Copper Water Pipe](Copper-Water-Pipe)
 - [Industrial Tank](Industrial-Tank)
+- [Pipe Striping](Pipe-Striping)
 - [Valves](Valves)
 - [Flow Meter](Flow-Meter)
 
@@ -17,6 +19,7 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Copper Water Pipe](Copper-Water-Pipe)
 - [Flow Meter](Flow-Meter)
 - [Valves](Valves)
+- [Pipe Striping](Pipe-Striping)
 - [Industrial Tank](Industrial-Tank)
 - [Cable Run Block](Cable-Run-Block)
 - [Quantum Pipe](Quantum-Pipe)
@@ -32,3 +35,4 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 
 ### Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
+- [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)

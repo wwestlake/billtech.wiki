@@ -6,6 +6,7 @@
 ## Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
 - [Architecture Rules](Architecture-Rules)
+- [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
 - [UI Side Configuration](UI-Side-Configuration)
 
 ## Infrastructure
@@ -18,6 +19,9 @@
 - [Tank Controller](Tank-Controller)
 - [Pump](Pump)
 - [Pipe Covers](Pipe-Covers)
+- [Pipe Striping](Pipe-Striping)
+- [Item Pipe](Item-Pipe)
+- [Item Controller](Item-Controller)
 - [Cable Run Block](Cable-Run-Block)
 - [Quantum Pipe](Quantum-Pipe)
 
