@@ -41,3 +41,4 @@
 - [Early Power with Methane](Early-Power-with-Methane)
 - [Recipe Book (Tier 1)](Recipe-Book)
 - [Industrial Chemistry](Industrial-Chemistry)
+- [Tech Tree (Current Layout)](Tech-Tree-Current-Layout)

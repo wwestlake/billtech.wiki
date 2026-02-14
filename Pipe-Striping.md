@@ -1,43 +1,30 @@
-﻿# Pipe Striping
+# Pipe Striping
 
-Pipe striping lets you label pipes with colored longitudinal stripes without crafting new pipe blocks. Stripes are cosmetic overlays synced to all players.
+Colored stripes label pipe and cable runs **and** split networks. Each stripeable block stores up to three dye indices; only matching signatures connect.
 
-## Stripe Applicator
-- Handheld tool that paints stripes; consumes dye items from inventory.
-- Modes: 1–3 stripes; sneak + use to cycle stripe count.
-- Color selection: scroll wheel with tool in hand; sneak + scroll switches which stripe channel you're editing.
-- Apply: right-click a pipe face to stripe all connected pipe segments of the same type; propagation stops at valves, regulators, filters, or chunk borders (configurable).
-- Preview: ghost stripes render while aiming; stripes apply on release.
-- Clear: use with no dye selected or apply soap to remove stripes.
+## Connectivity
+- Signature = ordered list of 1-3 dyes. Unstriped = empty signature.
+- Stripe-capable blocks connect only to neighbors with the same signature. Unstriped blocks connect only to other unstriped blocks.
+- Existing domain/tier checks still apply; stripes are an extra gate.
 
-## Color Legend (Suggested)
-- Red: Power/high-energy lines
-- Yellow: Item/logistics lines
-- Light Blue: Fluids/liquids
-- Green: Bio/organic
-- Purple: Data/control signals
-- White: Unassigned/general
-- Black: Shutdown/blocked line
+## Applying Stripes
+- **Stripe Applicator (handheld):** keep up to three dyes anywhere in your inventory; right-click a stripe-capable pipe/cable to write that signature. Sneak + right-click clears stripes on the targeted block. Survival consumes one of each used dye; Creative is free.
+- **Stripe Bench (manual + automatable):** insert a pipe/cable stack, 1-3 dyes, and plastic sheets (1 sheet stripes 4 items). Outputs pre-striped items ready to place. Supports direct player interaction and item automation.
 
-## Rendering Notes
-- Stripes run lengthwise on the side quads only, leaving pipe caps unchanged.
-- Stripes stay attached through block updates, chunk reloads, and server restarts.
-- Stripes are purely visual; they do not affect connectivity, throughput, or domains.
+## Rendering
+- Stripes render as thin colored bands centered on the side faces (north/south/east/west). End caps stay unchanged.
+- Render data comes from the block entity; stripes persist through chunk reloads and saves.
 
-## Crafting
-```
-Brush + Iron Nugget + Redstone Dust + Any Dye (shapeless) -> Stripe Applicator
-Initial dye sets the tool's first stripe color.
-```
-
-## Configuration
-- Max stripes per pipe (1–3).
-- Propagation depth: whether painting crosses chunk borders.
-- Gate blocks: which blocks stop propagation (valves, filters, regulators by default).
-- Allow dimension-crossing via portals (off by default).
-- Client toggle for ghost preview.
+## Suggested Color Legend
+- Red: Power / high-energy
+- Yellow: Items / logistics
+- Light Blue: Fluids
+- Green: Bio / organic
+- Purple: Control / data
+- White: General / unassigned
+- Black: Isolated / blocked
 
 ## Usage Tips
-- Use triple stripes at junctions: primary = line type, secondary = destination/zone, tertiary = pressure/priority.
-- Pair with [Pipe Covers](Pipe-Covers) on visible runs to hide pipes but leave stripes exposed on maintenance sides.
-- Document your legend near controllers using frames containing striped sample pipes.
+- Use different signatures for parallel trunks to prevent accidental bridges.
+- Standardize stripes: primary = medium, secondary = destination/zone, tertiary = priority.
+- Pair with [Pipe Covers](Pipe-Covers) to hide runs while leaving stripes exposed for maintenance.
