@@ -170,3 +170,6 @@ Crude oil is refined into fractions, then converted into plastics, rubber, and l
 ## Notes
 - Balance values (rates, energy costs, yields) should be configurable.
 - Sludge handling is required in the long run but should not be punishing in early Tier 2.
+
+## Related Tier 3 Chemistry Notes
+- [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)

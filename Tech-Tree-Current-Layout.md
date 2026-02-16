@@ -5,7 +5,7 @@ This is the current BillTech tech tree inferred from:
 - implemented machine behavior in `src/main/java/com/billtech/block/entity`
 - existing wiki progression notes
 
-Snapshot date: 2026-02-13
+Snapshot date: 2026-02-14
 
 ## Tier Bands
 
@@ -45,6 +45,29 @@ Snapshot date: 2026-02-13
 - Auto Crafter
 - Pipe Cover / Stripe Applicator / Stripe Bench (network organization layer)
 
+### Tier 3 (Draft): Power Expansion
+- Diesel Generator S/M/L
+- Boiler S + Steam Turbine S
+- Battery Bank S + Capacitor Bank S
+
+### Tier 3 (Draft): Practical Gear
+- Modular Armor Frame
+- Armor Addon Station
+- Prospector / Mining / Farming modules
+
+### Tier 3 (Draft): Tunnel Boring
+- The Mite (1x1)
+- Tunnel Bore 2x2
+- Tunnel Bore 3x3
+- Tunnel Bore 4x4
+- Tunnel Bore 5x5
+
+### Tier 3 (Draft): Mad Scientist
+- Essence Extractor
+- Infusion Brewer
+- Mob Essence
+- Splash Potion of Subjugation
+
 ## Main Progression Paths
 
 ### Path A: Early Reliable Energy
@@ -73,6 +96,32 @@ Snapshot date: 2026-02-13
 3. `recipe_encoder`
 4. `auto_crafter`
 5. network readability: covers + striping
+
+### Path E (Draft): Tier 3 Power
+1. `distiller` + `cracking_tower_controller`
+2. `diesel_generator_s`
+3. `boiler_s` + `steam_turbine_s`
+4. `battery_bank_s` + `capacitor_bank_s`
+5. scale to M/L tiers
+
+### Path F (Draft): Tier 3 Practical Gear
+1. `reactor` + `separator`
+2. `modular_armor_frame`
+3. `armor_addon_station`
+4. role modules (`prospector`, `mining`, `farming`)
+
+### Path G (Draft): Tier 3 Tunnel Boring
+1. `diesel_generator_s` + `battery_bank_s`
+2. `prospector_module`
+3. `tunnel_bore_mite`
+4. bore size upgrades (`2x2` -> `3x3` -> `4x4` -> `5x5`)
+
+### Path H (Draft): Tier 3 Mad Scientist
+1. `reactor` + `separator`
+2. `essence_extractor`
+3. `mob_essence`
+4. `infusion_brewer`
+5. `splash_potion_subjugation`
 
 ## Unlock Graph (Current)
 

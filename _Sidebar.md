@@ -5,6 +5,8 @@
 
 ## Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
+- [Tech Note: Modular Armor Laminate Process](Tech-Note-Modular-Armor-Laminate)
+- [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)
 - [Architecture Rules](Architecture-Rules)
 - [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
 - [UI Side Configuration](UI-Side-Configuration)
@@ -42,3 +44,9 @@
 - [Recipe Book (Tier 1)](Recipe-Book)
 - [Industrial Chemistry](Industrial-Chemistry)
 - [Tech Tree (Current Layout)](Tech-Tree-Current-Layout)
+- [Tier 3](Tier-3)
+- [Tier 3 Power Expansion (Draft)](Tier-3-Power-Expansion)
+- [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
+- [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
+- [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
+- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)

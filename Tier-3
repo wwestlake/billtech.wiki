@@ -1,0 +1,241 @@
+# Tier 3
+
+Tier 3 adds specialized branches that build on Tier 2 chemistry, automation, and fluid logistics.
+
+This page defines the Tier 3 planning surface and branch map.
+
+---
+
+## Tier 3 Entry Expectations
+
+Before entering Tier 3, players should already have:
+
+- Stable power generation
+- Fluid transport and tank infrastructure
+- Working chemistry loop (Separator + Reactor + Distiller/Cracking where needed)
+- Basic automation (Item Controller + Auto Crafter path)
+
+Tier 3 is not about basic production. It is about high-risk specialization.
+
+---
+
+## Tier 3 Branch Map (Current Draft)
+
+- **Practical Industry:** armor, weapons, mining tools, and farming tools
+- **Power Expansion:** diesel generators and steam power, each with scalable sizes
+- **Tunnel Boring:** modular bores from 1x1 scout to 5x5 industrial profiles
+- **Mad Scientist:** bio-extraction, behavioral chemistry, controlled monster conversion
+- **Signal Infrastructure:** redstone logistics over color-coded pipe networks
+
+---
+
+## Branch: Practical Industry
+
+Tier 3 should include practical progression rewards, not only factory throughput.
+
+See: [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
+
+### Scope
+
+- Industrial armor sets
+- Industrial weapon line
+- Advanced mining tools
+- Advanced farming tools
+
+### Power Entry for Tier 3
+
+See: [Tier 3 Power Expansion (Draft)](Tier-3-Power-Expansion)
+
+Tier 3 starts with practical generation scale-up:
+
+- Diesel generator family (S/M/L)
+- Steam power family (Boiler + Turbine, S/M/L)
+- Power storage family (Battery Banks + Capacitor Banks, S/M/L)
+
+### Mining Automation Entry for Tier 3
+
+See: [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
+
+Tunnel boring progression:
+
+- The Mite (1x1)
+- Tunnel Bore 2x2
+- Tunnel Bore 3x3
+- Tunnel Bore 4x4
+- Tunnel Bore 5x5
+
+### Design Intent
+
+- Upgrades should feel meaningful in moment-to-moment play, not only machine back-end.
+- Practical gear should consume Tier 2 outputs so chemistry and refining stay relevant.
+- Tools should favor utility and reliability over raw vanilla-stat power creep.
+- Chemistry should supply scalable color production (synthetic dyes + colored plastics).
+
+Related note:
+
+- [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)
+
+### Candidate Feature Buckets
+
+- Armor:
+  - Hazard resistance variants (acid, fire, blast, or chemical handling focus)
+  - Utility module slots (future)
+- Weapons:
+  - Stable high-throughput combat tools for hostile-factory zones
+  - Optional chemistry-linked effects
+- Mining:
+  - Vein-clearing or throughput-focused mining tools
+  - Better integration with automation loops
+- Farming:
+  - Area harvest tools
+  - Soil/plant-state utilities for renewable inputs
+
+---
+
+## Branch: Mad Scientist
+
+The Mad Scientist branch converts hostile-life logistics into a fluid chemistry system.
+
+Core fantasy:
+
+- Capture/kill mobs for a chemical resource
+- Process that resource into control agents
+- Temporarily force hostile entities into allied behavior
+- Manage backlash when control expires
+
+---
+
+## Core Fluid: Mob Essence
+
+- **Name:** Mob Essence
+- **Type:** Fluid
+- **Storage:** Any standard BillTech fluid tank
+- **Transport:** Any standard BillTech fluid pipe network
+
+Mob Essence is intentionally treated like normal fluid infrastructure so Tier 2 investments remain relevant.
+
+---
+
+## Machine: Essence Extractor
+
+Primary Tier 3 machine for this branch.
+
+### Function
+
+- Consumes mobs
+- Generates Mob Essence
+- Requires energy and containment
+
+### Inputs
+
+- Energy
+- Captured/contained mobs (implementation-specific capture method)
+- Optional additive/catalyst (future balancing hook)
+
+### Outputs
+
+- Mob Essence (fluid)
+- Optional byproducts (future expansion)
+
+### Design Rules
+
+- Extraction kills the target mob
+- No player combat credit from extractor kills
+- Boss-tier entities are excluded by default
+
+---
+
+## Machine: Infusion Brewer (Mad Scientist Chemistry)
+
+Converts Mob Essence into behavior-control agents.
+
+### Example Product
+
+- **Splash Potion of Subjugation** (working name)
+
+### Baseline Recipe Intent
+
+- Mob Essence
+- Reagent(s) from existing chemistry chain
+- Splash potion base
+
+---
+
+## Effect: Temporary Forced Allegiance
+
+When a valid mob is hit by the splash effect:
+
+- It fights for the thrower for **1 in-game day** (~24000 ticks).
+- Reapplication before expiry refreshes duration.
+
+When allegiance ends:
+
+- Mob reverts to normal faction behavior.
+- Mob enters an **Enraged Reversion** state (strong retaliation flavor).
+- Mob gains temporary **Subjugation Immunity** and cannot be immediately re-controlled.
+
+### Default Timing Targets (starting balance)
+
+- Allegiance duration: `24000` ticks
+- Subjugation immunity cooldown: `6000` ticks
+- Enraged window: configurable (recommended `600`-`1200` ticks)
+
+---
+
+## Valid Targets and Restrictions
+
+Default target policy:
+
+- Allowed: common hostile mobs
+- Disallowed: bosses and special scripted entities
+- Recommended disallow: villagers and already-tamed pets
+
+This avoids grief-heavy behavior and ownership conflicts.
+
+---
+
+## Balance and Risk Model
+
+- Strong effect, short certainty window
+- Reversion creates tactical risk rather than permanent control
+- Essence yield should scale by mob danger/value
+- Large-scale use should require meaningful fluid throughput and storage
+
+Mad Scientist should feel powerful, but unstable.
+
+---
+
+## Integration Notes
+
+- Uses existing Tier 2 fluid transport/storage directly
+- Encourages mixed factory layouts: mob farms + chemistry + logistics
+- Pairs naturally with striping/covers for bio-fluid segregation
+
+---
+
+## Branch: Signal Infrastructure
+
+Tier 3 introduces redstone as a routed transport domain.
+
+See: [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
+
+### Core Goals
+
+- Move redstone signal/material through pipe networks
+- Allow color-coded signal domains using existing striping conventions
+- Provide machine-level conversion between redstone and redstone-pipe form
+
+---
+
+## Status
+
+- Tier designation: **Tier 3**
+- Current status: **Early design documentation in progress**
+
+Future pages to add:
+
+- Essence Extractor
+- Mob Essence
+- Infusion Brewer
+- Splash Potion of Subjugation
+- Redstone Pipe Devices

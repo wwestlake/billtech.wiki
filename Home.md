@@ -7,6 +7,14 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 ## Quick Links
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
 - [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
+- [Tech Note: Modular Armor Laminate Process](Tech-Note-Modular-Armor-Laminate)
+- [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)
+- [Tier 3](Tier-3)
+- [Tier 3 Power Expansion (Draft)](Tier-3-Power-Expansion)
+- [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
+- [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
+- [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
+- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
 - [Copper Water Pipe](Copper-Water-Pipe)
 - [Industrial Tank](Industrial-Tank)
 - [Pipe Striping](Pipe-Striping)
@@ -32,7 +40,15 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 
 ### Guides
 - [Early Power with Methane](Early-Power-with-Methane)
+- [Tier 3](Tier-3)
+- [Tier 3 Power Expansion (Draft)](Tier-3-Power-Expansion)
+- [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
+- [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
+- [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
+- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
 
 ### Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
 - [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
+- [Tech Note: Modular Armor Laminate Process](Tech-Note-Modular-Armor-Laminate)
+- [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)
