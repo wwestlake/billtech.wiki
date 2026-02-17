@@ -43,6 +43,7 @@
 ## Guides
 - [Early Power with Methane](Early-Power-with-Methane)
 - [Recipe Book (Tier 1)](Recipe-Book)
+- [Machine Upgrades](Machine-Upgrades)
 - [Industrial Chemistry](Industrial-Chemistry)
 - [Tech Tree (Current Layout)](Tech-Tree-Current-Layout)
 - [Tier 3](Tier-3)

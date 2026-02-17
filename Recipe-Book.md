@@ -214,6 +214,8 @@ S S S
 - Storage Upgrade: Upgrade Base + Chest
 - Power Upgrade: Upgrade Base + Blaze Rod
 - Energy Upgrade: Upgrade Base + Ender Pearl
+- Multi-Kill Upgrade: Upgrade Base + Ender Pearl
+- Yield Upgrade: Upgrade Base + Emerald
 
 ## Smelting
 - Steel Ingot: Smelt Iron Ingot

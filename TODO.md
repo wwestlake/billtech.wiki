@@ -1,6 +1,6 @@
 # Bill Tech TODO
 
-Last updated: 2026-02-16
+Last updated: 2026-02-17
 
 Use this page as the working task list. Keep items small and actionable.
 
@@ -15,6 +15,8 @@ Use this page as the working task list. Keep items small and actionable.
 - [ ] Add/refresh screenshots in wiki pages for updated pipe and cable visuals.
 - [ ] Review block/item naming consistency for old vs new pipe terminology.
 - [ ] Add one short migration note in wiki changelog-style section (what changed and why).
+- [ ] Review and standardize textures for all upgrade items (speed, power, energy, storage, multi-kill, yield).
+- [ ] Audit upgrade coverage by tier (Tier 1, Tier 2, Tier 3) and document existing machine upgrades before adding new ones.
 
 ## Later
 - [ ] Define final visual language for tiers (T1/T2/T3) across cables, pipes, and machine accents.

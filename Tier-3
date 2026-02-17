@@ -103,6 +103,12 @@ Core fantasy:
 - Temporarily force hostile entities into allied behavior
 - Manage backlash when control expires
 
+Extended fantasy hooks:
+
+- Harness lightning as a dangerous catalyst for advanced control chemistry
+- Build controllable guard squads for base and castle defense
+- Accept instability events as the cost of high-end control power
+
 ---
 
 ## Core Fluid: Mob Essence
@@ -111,6 +117,7 @@ Core fantasy:
 - **Type:** Fluid
 - **Storage:** Any standard BillTech fluid tank
 - **Transport:** Any standard BillTech fluid pipe network
+- **Containers:** BillTech chemical-style special buckets, or direct tank/pipe handling with no bucket step required
 
 Mob Essence is intentionally treated like normal fluid infrastructure so Tier 2 investments remain relevant.
 
@@ -125,23 +132,36 @@ Primary Tier 3 machine for this branch.
 - Consumes mobs
 - Generates Mob Essence
 - Requires energy and containment
+- Does **not** require lightning for extraction
+- Runs against mobs inside a dedicated extraction chamber block setup
 
 ### Inputs
 
 - Energy
 - Captured/contained mobs (implementation-specific capture method)
 - Optional additive/catalyst (future balancing hook)
+- Chamber feed supports top-drop insertion for convenient mob loading
 
 ### Outputs
 
 - Mob Essence (fluid)
 - Optional byproducts (future expansion)
+- Mob item drops routed to item transport (item pipe path)
 
 ### Design Rules
 
 - Extraction kills the target mob
+- Machine processes faster/more efficiently when target mobs are pre-damaged
 - No player combat credit from extractor kills
+- No XP drops from extractor kills
 - Boss-tier entities are excluded by default
+- Essence output can be pulled into special buckets or directly into fluid pipes/tanks
+- Item drops should emit to connected `item_pipe` for storage or disposal routing
+
+### Logistics Follow-Ups
+
+- Define standardized item-routing policies for extractor byproducts
+- Add disposal systems (voiding, filtering, or burn-off paths) for overflow/undesired drops
 
 ---
 
@@ -161,24 +181,172 @@ Converts Mob Essence into behavior-control agents.
 
 ---
 
-## Effect: Temporary Forced Allegiance
+## Lightning Integration (Tier 3 Mad Scientist)
+
+Lightning is a branch-specific accelerator and risk source.
+
+### Design Intent
+
+- Make storms and charged power relevant to endgame chemistry.
+- Provide a non-trivial upgrade path from "basic subjugation" to "stable guard control".
+- Keep it dangerous enough that overuse can backfire.
+
+### Candidate Components
+
+- **Lightning Rod Array:** captures natural strikes into machine-safe charge.
+- **Arc Capacitor Bank:** buffers short lightning bursts for machine use.
+- **Storm Trigger Coil (late):** expensive way to provoke controlled lightning events.
+- **Tesla Coil:** high-power synthetic lightning source; costly to build and run.
+
+### Gameplay Role
+
+- Lightning charge is consumed as a catalyst in advanced infusion recipes.
+- Charged recipes improve control reliability, duration, or guard utility.
+- Mismanaged charge can trigger branch-specific faults (entity surge, machine stun, or backlash pulse).
+- Tesla Coil path is the "no waiting on weather" option if the player can sustain heavy power draw.
+- Lightning is required for the mob-control step, not for creating Mob Essence.
+
+### Tesla Coil (Draft Notes)
+
+- **Purpose:** Generate controllable lightning events without natural storms.
+- **Cost direction:** large amounts of copper wire/cable, steel structure parts, and advanced electrical components.
+- **Tradeoff:** high upfront materials plus very high ongoing energy consumption.
+- **Intent:** reward industrial-scale infrastructure with faster Mad Scientist progression.
+
+---
+
+## Machine: Control Conductor Pad (Mob Immobilizer)
+
+Used for initiating mobile mob control (separate from Sentry).
+
+### Function
+
+- Holds a target mob in place so it cannot move during control setup.
+- Receives lightning event (natural or Tesla Coil-assisted).
+- Serves as the pre-subjugation staging block.
+
+### Flow
+
+1. Drop or move target mob onto the conductor pad.
+2. Mob becomes immobilized while the pad is active.
+3. Apply lightning to the mob.
+4. Hit with Splash Potion of Subjugation.
+5. On success, mob is released and becomes a mobile allied combat unit.
+
+---
+
+## Control Sequence and Temporary Allegiance
+
+1. Produce **Mob Essence** with the Essence Extractor.
+2. Brew control chemistry from Mob Essence and convert it to a **Splash Potion of Subjugation**.
+3. Place target mob on the **Control Conductor Pad** (immobilized).
+4. Apply a lightning event to the target (natural strike or Tesla Coil).
+5. Hit the target with the Splash Potion of Subjugation.
+
+If the order is broken, control does not apply.
 
 When a valid mob is hit by the splash effect:
 
 - It fights for the thrower for **1 in-game day** (~24000 ticks).
 - Reapplication before expiry refreshes duration.
 
-When allegiance ends:
+When allegiance ends or renewal is missed:
 
 - Mob reverts to normal faction behavior.
-- Mob enters an **Enraged Reversion** state (strong retaliation flavor).
-- Mob gains temporary **Subjugation Immunity** and cannot be immediately re-controlled.
+- Mob turns hostile to the owner and enters an **Enraged Reversion** state.
+- Additional subjugation potions do nothing during the immunity state.
 
 ### Default Timing Targets (starting balance)
 
 - Allegiance duration: `24000` ticks
-- Subjugation immunity cooldown: `6000` ticks
+- Renewal rule: can only be renewed **before** expiry with another splash hit
+- Subjugation immunity cooldown: `6000` ticks (or branch-tuned value)
 - Enraged window: configurable (recommended `600`-`1200` ticks)
+
+---
+
+## Permanent Construct: Mud Golem
+
+Mud Golem is the permanent-control exception in this branch.
+
+### Creation Flow
+
+1. Build a golem-shaped structure from mud blocks.
+2. Brew **Mud Golem Potion** (made from Mob Essence chemistry).
+3. Splash the completed mud golem structure with the potion.
+4. Structure converts into a permanent Mud Golem ally.
+
+### Rules
+
+- Mud Golem control does not expire like subjugated hostile mobs.
+- Intended as a durable defensive/utility unit with lower volatility.
+- Balance should gate it behind meaningful Mob Essence and chemistry cost.
+
+---
+
+## Guard Control System (Castle Defense)
+
+Controlled mobs should be usable as intentional, temporary defenders, not permanent automation.
+
+### Basic Guard Behavior
+
+- Controlled mobs bind to the player who applied control.
+- Optional **Guard Anchor** block defines home position and patrol radius.
+- Guards prioritize hostile threats to owner and protected area.
+- Guards avoid passive/neutral targets unless explicitly configured.
+
+### Ownership and Command Rules
+
+- Only owner can assign/unassign a guard anchor.
+- Guards have a hard leash distance from anchor to prevent cross-map abuse.
+- Offline owner behavior should be conservative (idle at anchor, no roaming hunts).
+
+### Failure and Reversion Rules
+
+- On expiry, guards revert and may enter enraged behavior for a short period.
+- Reversion near an anchor should produce a clear warning (audio/particle/UI).
+- Re-controlled entities should retain immunity cooldown to prevent chain-lock loops.
+
+---
+
+## Machine: Sentry (Static Guard Chamber)
+
+The Sentry is a fixed-position defensive chamber for controlled skeleton-style guards.
+
+### Structure Concept
+
+- Three-block vertical stack:
+  - Bottom: `sentry_controller`
+  - Middle: `sentry_container`
+  - Top: `sentry_cover`
+- Chamber space is the `sentry_container` (one skeleton-type guard)
+- Multi-block must remain intact to operate
+
+### Build and Loading Sequence
+
+1. Place `sentry_controller` on the bottom.
+2. Place `sentry_container` on top of the controller.
+3. Drop target mob from above into the open container.
+4. Place `sentry_cover` on top to seal and activate structure checks.
+
+### Operation
+
+- `sentry_controller` consumes power continuously.
+- `sentry_controller` also consumes Mob Essence for sustain/activation.
+- Not portable once placed (intended as base/castle infrastructure)
+
+### Behavior
+
+- Protects the contained guard mob from outside damage while chamber is powered/active
+- Allows contained guard to attack unauthorized targets in range
+- Intended as perimeter-defense infrastructure, not mobile combat utility
+
+### Authorization (Draft / TBD)
+
+- Candidate model: owner + trusted player list stored on the Sentry controller block
+- Candidate model: team/faction integration when available
+- Candidate model: redstone lock mode (safe/off/armed states)
+- Final policy should prevent grief-friendly defaults
 
 ---
 
@@ -238,4 +406,12 @@ Future pages to add:
 - Mob Essence
 - Infusion Brewer
 - Splash Potion of Subjugation
+- Mud Golem Potion
+- Mud Golem
+- Control Conductor Pad
+- Guard Anchor
+- Sentry
+- Arc Capacitor Bank
+- Storm Trigger Coil
+- Tesla Coil
 - Redstone Pipe Devices
