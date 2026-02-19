@@ -15,6 +15,11 @@ Use one physical cable network with two logical layers:
 
 Control signals ride on power lines, so plants can use one cable trunk for both power and automation control.
 
+Cable progression target for Tier 3:
+
+- `hv_shielded_cable`: yellow HV power trunk (energy only)
+- `hv_shielded_power_comm_cable`: yellow HV power + control-capable trunk
+
 ---
 
 ## Why This Fits Bill Tech
@@ -28,7 +33,7 @@ Control signals ride on power lines, so plants can use one cable trunk for both 
 
 ## v1 Scope
 
-1. Add control-channel support to existing energy cable network.
+1. Add control-channel support to Tier 3 HV power+comm cable lane.
 2. Add a **Plant Control Console** block with a central UI.
 3. Add machine-side control interface for selected machines.
 4. Support basic telemetry + command writing from console.
@@ -147,6 +152,24 @@ Interlock actions (simple):
 - Unlock after Tier 2 automation baseline.
 - Console and control-capable components should require meaningful materials (steel/plastic/electrical components + chemistry outputs).
 - Local machine operation must remain possible without console.
+- Keep energy-only HV cable as the cheaper baseline; power+comm cable is a deliberate upgrade path.
+
+---
+
+## Tier 3 Transmission Integration
+
+Recommended plant topology:
+
+1. Multiple generators -> **Power Aggregator**
+2. Aggregator output -> **Step-Up Transformer**
+3. Step-Up output -> **HV trunk** (`hv_shielded_cable` or `hv_shielded_power_comm_cable`)
+4. Remote trunk output -> **Step-Down Transformer**
+5. Local machine branches
+
+Control channel policy:
+
+- Only `hv_shielded_power_comm_cable` participates in control-layer traffic.
+- `hv_shielded_cable` remains pure power transport.
 
 ---
 

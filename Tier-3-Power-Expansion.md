@@ -66,10 +66,16 @@ Tier 3 generation requires a new cable tier to move power at industrial rates.
 - Cloth insulated cable: low transfer
 - Insulated copper cable: medium transfer
 
-### Tier 3 Addition (draft)
+### Tier 3 Additions (approved direction)
 
-- **HV Cable** (new block)
-- Intended for diesel/steam/storage trunk lines
+- **HV Shielded Cable** (`hv_shielded_cable`)
+  - Energy-only Tier 3 trunk cable
+  - Yellow identity color
+  - Stripe-capable and compatible with existing cable connection/covers workflow
+- **HV Shielded Power + Communication Cable** (`hv_shielded_power_comm_cable`)
+  - Same HV power capability as HV Shielded Cable
+  - Adds control-channel readiness for plant-wide monitoring/control
+  - Yellow family, stripe-capable, same cable UX conventions
 
 ### First-Pass Target Envelope
 
@@ -81,6 +87,48 @@ Tier 3 generation requires a new cable tier to move power at industrial rates.
 
 - Mixed-tier cable networks should still clamp to weakest segment.
 - HV is for trunking; smaller tiers remain useful for local machine branches.
+- Use step-up/step-down infrastructure for efficient long-haul transmission.
+
+---
+
+## Voltage Tier Model (Draft)
+
+- **LV:** legacy low-tier machine/cable lane
+- **MV:** current insulated cable lane
+- **HV:** Tier 3 shielded trunk lane
+
+Intent:
+
+- Local machine branches stay LV/MV.
+- Plant backbones move to HV.
+- HV should be the preferred lane for multi-plant aggregation and long-distance transfer.
+
+---
+
+## Transformer Infrastructure (Required)
+
+Add a Transformer block with explicit mode:
+
+- `STEP_UP`: raises lower-tier input to HV trunk output.
+- `STEP_DOWN`: converts HV trunk input to lower-tier machine output.
+
+Design expectations:
+
+- Side-configurable I/O.
+- Clear UI mode/state.
+- Predictable behavior under overload (no silent power disappearance).
+
+---
+
+## Power Aggregation (Recommended)
+
+Add a **Power Aggregator** block to combine multiple generation feeds before transformer/trunk routing.
+
+Role:
+
+- Collect parallel generator outputs (diesel/steam/mixed).
+- Expose one managed output bus to Step-Up Transformer.
+- Reduce wiring complexity and improve plant readability.
 
 ---
 
@@ -146,11 +194,14 @@ Generation without storage should work, but storage should unlock stable factory
 ## Progression Order (Recommended)
 
 1. Diesel Generator S (first Tier 3 power unlock)
-2. HV Cable
-3. Battery Bank S + Capacitor Bank S
-4. Boiler S + Turbine S
-5. Diesel M, Steam M, and Storage M
-6. Diesel L, Steam L, and Storage L
+2. HV Shielded Cable
+3. Step-Up / Step-Down Transformer
+4. HV Shielded Power + Communication Cable
+5. Battery Bank S + Capacitor Bank S
+6. Boiler S + Turbine S
+7. Power Aggregator
+8. Diesel M, Steam M, and Storage M
+9. Diesel L, Steam L, and Storage L
 
 This creates a practical progression while preserving meaningful choices.
 
@@ -161,6 +212,18 @@ This creates a practical progression while preserving meaningful choices.
 - Tie into existing fluid pipe/tank ecosystem.
 - Encourage dedicated fuel bus design (striped lanes).
 - Make power routing choices visible in base architecture.
+- Keep HV cable visuals clearly identifiable (yellow lane family).
+- Preserve striping/covers compatibility for both new HV cable variants.
+
+---
+
+## Prepare To Implement (Execution Order)
+
+1. Implement `hv_shielded_cable` (energy-only) with shared cable/striping behavior.
+2. Implement `hv_shielded_power_comm_cable` on same base cable capability path.
+3. Implement Transformer (`STEP_UP`/`STEP_DOWN`) and tier-safe transfer rules.
+4. Implement Power Aggregator for multi-source trunk feeds.
+5. Tune throughput/limits after real factory playtests.
 
 ---
 
