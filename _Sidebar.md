@@ -22,6 +22,8 @@
 - [Tank Controller](Tank-Controller)
 - [Pump](Pump)
 - [Plant Control Spec (v1)](Plant-Control-Spec-v1)
+- [Automation Requirements (v2)](Automation-Requirements-v2)
+- [Automation Alley](Automation-Alley)
 - [Pipe Covers](Pipe-Covers)
 - [Pipe Striping](Pipe-Striping)
 - [Item Pipe](Item-Pipe)
@@ -54,3 +56,4 @@
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
 - [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
 - [Redstone Pipe Spec (v1)](Redstone-Pipe-Spec)
+- [Automation Requirements (v2)](Automation-Requirements-v2)

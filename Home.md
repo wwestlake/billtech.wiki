@@ -15,6 +15,8 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
 - [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
+- [Automation Requirements (v2)](Automation-Requirements-v2)
+- [Automation Alley](Automation-Alley)
 - [Copper Water Pipe](Copper-Water-Pipe)
 - [Industrial Tank](Industrial-Tank)
 - [Pipe Striping](Pipe-Striping)
@@ -46,6 +48,7 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
 - [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
+- [Automation Requirements (v2)](Automation-Requirements-v2)
 
 ### Tech Notes
 - [Tech Note: Pipe Domains](Tech-Note-Pipe-Domains)
