@@ -1,3 +1,5 @@
+> **Status: Obsolete / Archived**
+
 # Copper Water Pipe
 
 The **Copper Water Pipe** is the early-game fluid transport pipe.

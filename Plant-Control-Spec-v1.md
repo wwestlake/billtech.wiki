@@ -1,3 +1,5 @@
+> **Status: Legacy / Superseded**
+
 # Plant Control Spec (v1)
 
 This page defines a central monitoring/control concept for Bill Tech chemical plants.

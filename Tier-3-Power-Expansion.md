@@ -1,3 +1,5 @@
+> **Status: Draft / In Development**
+
 # Tier 3 Power Expansion (Draft)
 
 Tier 3 begins with a missing lane in current progression: scalable power generation beyond Tier 1/Tier 1.5.

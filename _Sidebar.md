@@ -13,7 +13,7 @@
 - [UI Side Configuration](UI-Side-Configuration)
 
 ## Infrastructure
-- [Copper Water Pipe](Copper-Water-Pipe)
+- [Fluid Pipe](Fluid-Pipe)
 - [Flow Meter](Flow-Meter)
 - [Valve](Valve)
 - [Check Valve](Check-Valve)
@@ -21,9 +21,7 @@
 - [Industrial Tank](Industrial-Tank)
 - [Tank Controller](Tank-Controller)
 - [Pump](Pump)
-- [Plant Control Spec (v1)](Plant-Control-Spec-v1)
 - [Automation Requirements (v2)](Automation-Requirements-v2)
-- [Automation Alley](Automation-Alley)
 - [Pipe Covers](Pipe-Covers)
 - [Pipe Striping](Pipe-Striping)
 - [Item Pipe](Item-Pipe)
@@ -54,6 +52,10 @@
 - [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
 - [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
-- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
+
+## Legacy Specs (Superseded)
+- [Copper Water Pipe](Copper-Water-Pipe)
+- [Plant Control Spec (v1)](Plant-Control-Spec-v1)
+- [Automation Alley](Automation-Alley)
 - [Redstone Pipe Spec (v1)](Redstone-Pipe-Spec)
-- [Automation Requirements (v2)](Automation-Requirements-v2)
+- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)

@@ -1,3 +1,5 @@
+> **Status: Legacy / Superseded**
+
 # Redstone Pipe Spec (v1)
 
 This page defines the implementation spec for Tier 3 redstone logistics in Bill Tech.

@@ -1,3 +1,5 @@
+> **Status: Legacy / Superseded**
+
 # Redstone Pipe Network (Tier 3 Draft)
 
 Tier 3 adds a dedicated redstone transport track that behaves like other BillTech pipe domains.

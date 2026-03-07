@@ -1,3 +1,5 @@
+> **Status: Legacy / Superseded**
+
 # Automation Alley
 
 Automation Alley is the reference guide for plant-scale machine automation in Bill Tech.

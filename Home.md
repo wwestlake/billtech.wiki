@@ -14,10 +14,8 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
 - [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
-- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
 - [Automation Requirements (v2)](Automation-Requirements-v2)
-- [Automation Alley](Automation-Alley)
-- [Copper Water Pipe](Copper-Water-Pipe)
+- [Fluid Pipe](Fluid-Pipe)
 - [Industrial Tank](Industrial-Tank)
 - [Pipe Striping](Pipe-Striping)
 - [Valves](Valves)
@@ -26,7 +24,7 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 ## Sections
 
 ### Infrastructure
-- [Copper Water Pipe](Copper-Water-Pipe)
+- [Fluid Pipe](Fluid-Pipe)
 - [Flow Meter](Flow-Meter)
 - [Valves](Valves)
 - [Pipe Striping](Pipe-Striping)
@@ -47,7 +45,6 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Tier 3 Power Storage (Draft)](Tier-3-Power-Storage)
 - [Tier 3 Tunnel Boring (Draft)](Tier-3-Tunnel-Boring)
 - [Practical Tier 3 Gear (Draft)](Practical-Tier-3-Gear)
-- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)
 - [Automation Requirements (v2)](Automation-Requirements-v2)
 
 ### Tech Notes
@@ -55,3 +52,10 @@ Welcome to the Bill Tech wiki. This wiki documents system-level design, machines
 - [Architecture Note: Pipe Striping](Architecture-Note-Pipe-Striping)
 - [Tech Note: Modular Armor Laminate Process](Tech-Note-Modular-Armor-Laminate)
 - [Tech Note: Synthetic Dyes and Colored Plastics](Tech-Note-Synthetic-Dyes-and-Colored-Plastics)
+
+### Legacy Specs (Superseded)
+- [Copper Water Pipe](Copper-Water-Pipe)
+- [Plant Control Spec (v1)](Plant-Control-Spec-v1)
+- [Automation Alley](Automation-Alley)
+- [Redstone Pipe Spec (v1)](Redstone-Pipe-Spec)
+- [Redstone Pipe Network (Tier 3 Draft)](Redstone-Pipe-Network)

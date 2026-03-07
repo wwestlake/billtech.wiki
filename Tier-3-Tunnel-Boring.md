@@ -1,3 +1,5 @@
+> **Status: Draft / In Development**
+
 # Tier 3 Tunnel Boring (Draft)
 
 Tier 3 adds a mining automation branch centered on modular tunnel bores.

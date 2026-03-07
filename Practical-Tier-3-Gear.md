@@ -1,3 +1,5 @@
+> **Status: Draft / In Development**
+
 # Practical Tier 3 Gear (Draft)
 
 This page defines the Tier 3 practical gear path:
