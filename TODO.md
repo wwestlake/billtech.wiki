@@ -9,7 +9,7 @@ Use this page as the working task list. Keep items small and actionable.
 - [x] Remove or archive obsolete `Copper-Water-Pipe` wiki references once migration is fully complete.
 - [ ] Run a quick regression pass: pipe placement, connection rendering, transfer tick behavior, and cable visuals.
 - [ ] Confirm tank fluid rendering still works after latest cosmetic texture alignment changes.
-- [ ] Implement Tier 3 yellow HV cables: `hv_shielded_cable` then `hv_shielded_power_comm_cable`, both stripe/covers compatible.
+- [x] Implement Tier 3 yellow HV cables: `hv_shielded_cable` then `hv_shielded_power_comm_cable`, both stripe/covers compatible.
 
 ## Next
 - [ ] Color pass for pipes and power cables (consistent palette by domain/type).
